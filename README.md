@@ -49,12 +49,6 @@ popularized by Ben Graham in the original 2015 Kaggle DR competition:
 4. **Circular mask crop** — fundus images are circular; a circular mask removes any residual
    corner artifacts left after the border crop.
 
-![Before and after Ben Graham preprocessing](assets/preprocessing_before_after.png)
-
-Notice how the hard exudates (the bright yellow-white deposits) barely stand out in the raw
-image but become sharply defined after preprocessing — this is exactly the kind of signal the
-model needs to pick up on to grade severity correctly.
-
 ### 2. Augmentation
 
 Training augmentations (via Albumentations) include horizontal/vertical flips, random 90°
